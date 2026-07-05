@@ -49,7 +49,7 @@ export const projects: Project[] = [
     category: 'Elite Personal Training & Coaching',
     image: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=1200',
     tags: ['Next.js', 'Framer Motion', 'Tailwind CSS'],
-    link: 'https://xtream-body-health-fitness.vercel.app/',
+    link: 'https://xtreme-body-health-fitness.vercel.app/',
     description: 'A premium bespoke fitness brand experience for Xtream Body, engineered to convert organic traffic into elite training clients through elegant visual storytelling.',
     stats: [
       { label: 'Lead Conversion', value: '+120%' },
