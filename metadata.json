@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Studio",
+  "description": "Premium, minimalist portfolio website for Nexora Studio, a luxury website design and development agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
